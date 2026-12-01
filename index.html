@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michael Galiardi · IT support & homelab</title>
+<meta name="description" content="Michael Galiardi: Air Force veteran heading into IT support. Homelab, Linux, networking and open source.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❄️</text></svg>">
+<style>
+  :root { --bg:#0b1220; --card:#121c30; --line:#1f2d4a; --text:#e6eefc; --muted:#8aa0c4; --ice:#7cc8ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--text);
+         background: radial-gradient(1000px 520px at 15% -10%, #16305a 0%, transparent 60%), var(--bg); }
+  main { max-width:760px; margin:0 auto; padding:64px 22px 56px; }
+  h1 { font-size:38px; line-height:1.15; margin:0 0 6px; }
+  h1 span { color:var(--ice); }
+  .tag { color:var(--muted); font-size:17px; margin:0 0 22px; }
+  .links a { display:inline-block; margin:0 10px 10px 0; padding:8px 14px; border:1px solid var(--line); border-radius:999px;
+             color:var(--text); text-decoration:none; background:var(--card); font-size:14px; }
+  .links a:hover { border-color:var(--ice); }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:1.5px; color:var(--muted); margin:44px 0 12px; }
+  p { margin:0 0 12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin-bottom:12px; }
+  .card h3 { margin:0 0 4px; font-size:17px; }
+  .card .when { color:var(--muted); font-size:13px; margin-bottom:8px; }
+  ul { margin:0; padding-left:20px; } li { margin:4px 0; }
+  .chips span { display:inline-block; margin:0 6px 8px 0; padding:4px 10px; border-radius:6px; background:#16233d; color:#b9d4ff; font-size:13px; }
+  a { color:var(--ice); }
+  footer { color:var(--muted); font-size:13px; margin-top:48px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hi, I'm <span>Michael</span>.</h1>
+  <p class="tag">Air Force veteran heading into IT support. I run a homelab, tinker with Linux and contribute to open source.</p>
+  <div class="links">
+    <a href="mailto:micgaliardi@proton.me">✉️ micgaliardi@proton.me</a>
+    <a href="https://github.com/K1r0h">🐙 GitHub</a>
+  </div>
+
+  <h2>About</h2>
+  <p>I served in Air Force Security Forces, where the job was following procedure, paying attention to detail and
+     communicating clearly under pressure. These days I put that into IT: troubleshooting, keeping systems secure and
+     explaining what's going on in plain words. I'm looking for a remote help desk / IT support role.</p>
+
+  <h2>Homelab</h2>
+  <div class="card">
+    <h3>Proxmox server</h3>
+    <div class="when">Ongoing</div>
+    <ul>
+      <li>Virtual machines and containers for a password manager, network-wide ad blocking and game servers.</li>
+      <li>Hardened: default-deny firewall, SSH key-only logins, automatic security updates.</li>
+      <li>Remote access over a Tailscale VPN with no ports open to the internet; HTTPS on every service.</li>
+      <li>Nightly backups to two drives, with 7 days of history, plus host configuration backups.</li>
+    </ul>
+  </div>
+
+  <h2>Open source</h2>
+  <div class="card">
+    <h3>FFXIV on Android</h3>
+    <div class="when">2026</div>
+    <ul>
+      <li>Added a DXVK component importer to XIVLauncher-Android, merged after code review.</li>
+      <li>Contributed a performance optimization to FEX-Emu (x86-to-ARM emulator), merged upstream.</li>
+      <li>Traced a 60 to 20 FPS drop on a phone to thermal throttling from logs and telemetry.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>IINACT</h3>
+    <div class="when">2026</div>
+    <ul><li>Submitted two pull requests to a game combat-log tool and revised them after maintainer review.</li></ul>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="chips">
+    <span>Windows</span><span>Linux</span><span>Active Directory</span><span>Microsoft 365</span><span>Proxmox</span>
+    <span>DNS / DHCP</span><span>VPN</span><span>Firewalls</span><span>TLS certificates</span><span>Backups</span>
+    <span>Bash</span><span>Python</span><span>Git</span><span>Hardware troubleshooting</span>
+  </div>
+
+  <footer>❄️ saintshivasbake.com</footer>
+</main>
+</body>
+</html>
